@@ -14,7 +14,7 @@ Stabilne aplikacje na Androida · by Sohrom
 
 | Aplikacja | Opis | Wydanie |
 | :--- | :--- | :--- |
-| **KokoKod** | Skaner kodów kreskowych z aparatu i zdjęć; integracja z automatyzacjami. | <!-- stable:kokokod -->[3.3.1 · Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/download/kokokod-stable/KokoKod-3.3.1-331-b49015364704.apk)<!-- /stable:kokokod --> |
+| **KokoKod** | Skaner kodów kreskowych z aparatu i zdjęć; integracja z automatyzacjami. | <!-- stable:kokokod -->[3.4 · Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/download/kokokod-stable/KokoKod-3.4-345-b49039075511.apk)<!-- /stable:kokokod --> |
 | **Trasa** | Notatki, checklisty i archiwum tras; organizacja codziennej pracy. | <!-- stable:trasa -->[5.0 · Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/download/trasa-stable/Trasa-5.0-500000018-b48946166455.apk)<!-- /stable:trasa --> |
 
 [Wszystkie dostępne wydania APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases)
