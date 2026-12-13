@@ -17,6 +17,8 @@ Stabilne aplikacje na Androida · by Sohrom
 | **KokoKod** | Skaner kodów z aparatu i zdjęć, lokalne wspomaganie odczytu, historia i integracja z automatyzacjami. | <!-- stable:kokokod -->[3.4 · Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/download/kokokod-stable/KokoKod-3.4-345-b49039075511.apk)<!-- /stable:kokokod --> |
 | **Trasa** | Organizacja tras i pracy: checklisty, import, nawigacja, archiwum, finanse, statystyki, dziennik i PDF. | <!-- stable:trasa -->[5.0 · Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/download/trasa-stable/Trasa-5.0-500000018-b48946166455.apk)<!-- /stable:trasa --> |
 
+**Opisy wydań i pliki SHA-256:** [KokoKod STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/kokokod-stable) · [Trasa STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/trasa-stable).
+
 [Wszystkie dostępne wydania APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases)
 
 ## Dla ciekawskich — 5 niespodzianek
@@ -29,7 +31,7 @@ Bez instrukcji, bez spoilerów. Powodzenia w odkrywaniu!
 
 ## Instalacja
 
-Pobierz plik APK z wydania danej aplikacji. Android może poprosić o zezwolenie na instalację z tego źródła. Aktualizacje instaluj na istniejącą aplikację, bez jej odinstalowywania.
+Pobierz plik APK z wydania danej aplikacji. Android może poprosić o zezwolenie na instalację z tego źródła. Aktualizacje instaluj na istniejącą aplikację, bez jej odinstalowywania. Przed aktualizacją wykonaj kopię zapasową danych, jeżeli aplikacja udostępnia taką funkcję.
 
 Oficjalny KokoKod to kompletny instalator — nie wymaga dodatkowego pakietu multimediów. Każde wydanie zawiera jeden APK i odpowiadający mu plik SHA-256. Suma SHA-256 pozwala sprawdzić integralność pobranego pliku.
 
@@ -37,7 +39,7 @@ Do dystrybucji trafiają wyłącznie wydania stabilne zaakceptowane przez autora
 
 Don't Mess with Kicia pozostaje prywatnym projektem w fazie ALPHA i nie jest jeszcze dostępna do publicznego pobrania.
 
-Problemy i sugestie: [Issues](https://github.com/Sohrom/Kura-Software-Enterprise/issues).
+Problemy i sugestie: [Issues](https://github.com/Sohrom/Kura-Software-Enterprise/issues). W zgłoszeniu podaj nazwę aplikacji, wersję, model urządzenia, wersję Androida i kroki odtworzenia problemu. Nie publikuj danych klientów, prywatnych informacji ani sekretów aplikacji.
 
 ---
 
