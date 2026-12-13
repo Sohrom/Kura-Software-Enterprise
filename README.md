@@ -14,16 +14,28 @@ Stabilne aplikacje na Androida · by Sohrom
 
 | Aplikacja | Opis | Wydanie |
 | :--- | :--- | :--- |
-| **KokoKod** | Skaner kodów kreskowych z aparatu i zdjęć; integracja z automatyzacjami. | <!-- stable:kokokod -->[3.4 · Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/download/kokokod-stable/KokoKod-3.4-345-b49039075511.apk)<!-- /stable:kokokod --> |
-| **Trasa** | Notatki, checklisty i archiwum tras; organizacja codziennej pracy. | <!-- stable:trasa -->[5.0 · Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/download/trasa-stable/Trasa-5.0-500000018-b48946166455.apk)<!-- /stable:trasa --> |
+| **KokoKod** | Skaner kodów z aparatu i zdjęć, lokalne wspomaganie odczytu, historia i integracja z automatyzacjami. | <!-- stable:kokokod -->[3.4 · Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/download/kokokod-stable/KokoKod-3.4-345-b49039075511.apk)<!-- /stable:kokokod --> |
+| **Trasa** | Organizacja tras i pracy: checklisty, import, nawigacja, archiwum, finanse, statystyki, dziennik i PDF. | <!-- stable:trasa -->[5.0 · Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/download/trasa-stable/Trasa-5.0-500000018-b48946166455.apk)<!-- /stable:trasa --> |
 
 [Wszystkie dostępne wydania APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases)
+
+## Dla ciekawskich — 5 niespodzianek
+
+**Trasa — 3 Easter eggi.** Jeden prosty i graficzny, drugi rozbudowany i interaktywny, trzeci niedostrzegalny z normalnej perspektywy.
+
+**KokoKod — 2 Easter eggi.** Jeden niemal podany na tacy, drugi wymaga odpowiedniego czasu.
+
+Bez instrukcji, bez spoilerów. Powodzenia w odkrywaniu!
 
 ## Instalacja
 
 Pobierz plik APK z wydania danej aplikacji. Android może poprosić o zezwolenie na instalację z tego źródła. Aktualizacje instaluj na istniejącą aplikację, bez jej odinstalowywania.
 
-Do dystrybucji trafiają wyłącznie wydania stabilne. Każda aplikacja ma jeden aktualny kanał pobierania. Kod źródłowy i środowiska deweloperskie pozostają prywatne.
+Oficjalny KokoKod to kompletny instalator — nie wymaga dodatkowego pakietu multimediów. Każde wydanie zawiera jeden APK i odpowiadający mu plik SHA-256. Suma SHA-256 pozwala sprawdzić integralność pobranego pliku.
+
+Do dystrybucji trafiają wyłącznie wydania stabilne zaakceptowane przez autora. Każda aplikacja ma jeden aktualny kanał pobierania. Kod źródłowy i środowiska deweloperskie pozostają prywatne.
+
+Don't Mess with Kicia pozostaje prywatnym projektem w fazie ALPHA i nie jest jeszcze dostępna do publicznego pobrania.
 
 Problemy i sugestie: [Issues](https://github.com/Sohrom/Kura-Software-Enterprise/issues).
 
