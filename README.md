@@ -8,6 +8,9 @@
 
 Stabilne aplikacje na Androida · by Sohrom
 
+**[Oficjalna strona KSE](https://kurasoftwareenterprise.pages.dev/)** · [KSE Android Unlocked 2027](https://kurasoftwareenterprise.pages.dev/ksiazka/)
+
+
 </div>
 
 ## Aplikacje
@@ -20,6 +23,14 @@ Stabilne aplikacje na Androida · by Sohrom
 **Opisy wydań i pliki SHA-256:** [KokoKod STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/kokokod-stable) · [Trasa STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/trasa-stable).
 
 [Wszystkie dostępne wydania APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases)
+
+## KSE Android Unlocked 2027 — Od ADB do roota
+
+**Robert Kurzyński (Sohrom) · data premiery: 1 stycznia 2027 r.**
+
+Bezpłatny, praktyczny przewodnik po Androidzie: od ADB i diagnostyki, przez automatyzację i Shizuku, po świadome modyfikacje systemu i root. Książka łączy wyjaśnienia techniczne z przykładami, dobrymi praktykami i omówieniem ryzyka.
+
+[**Strona książki: opis, formaty PDF, PDF do druku i EPUB oraz informacje o audiobooku**](https://kurasoftwareenterprise.pages.dev/ksiazka/).
 
 ## Dla ciekawskich — 5 niespodzianek
 
